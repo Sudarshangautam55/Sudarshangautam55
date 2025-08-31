@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudarshan Gautam | Academic Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div id="topbar">
+  <span id="datetime">Loading Date & Time...</span>
+  <button id="lang-toggle" onclick="toggleLanguage()">संस्कृत / English</button>
+</div>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">Sudarshan Gautam</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#home" data-en="Home" data-sa="मुख्यपृष्ठ">Home</a>
+    <a href="#about" data-en="About Me" data-sa="मेरे बारे में">About Me</a>
+    <a href="#achievements" data-en="Awards & Achievements" data-sa="पुरस्कार और उपलब्धियाँ">Awards & Achievements</a>
+    <a href="#skills" data-en="Skills & Expertise" data-sa="कौशल और विशेषज्ञता">Skills & Expertise</a>
+    <a href="#workshops" data-en="Workshops" data-sa="कार्यशालाएँ">Workshops</a>
+    <a href="#seminars" data-en="Seminars/Conferences" data-sa="सम्मेलन/संगोष्ठियाँ">Seminars/Conferences</a>
+    <a href="#lectures" data-en="Lectures" data-sa="व्याख्यान">Lectures</a>
+    <a href="#publications" data-en="Publications" data-sa="प्रकाशन">Publications</a>
+    <a href="#gallery" data-en="Gallery" data-sa="गैलरी">Gallery</a>
+    <a href="#additional" data-en="Additional Info" data-sa="अतिरिक्त जानकारी">Additional Info</a>
+    <a href="#contact" data-en="Contact" data-sa="संपर्क करें">Contact</a>
+  </div>
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div><div></div><div></div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header id="home">
+  <img src="profile.jpg" alt="Sudarshan Gautam" class="profile-photo">
+  <h1 data-en="Sudarshan Gautam" data-sa="सुदर्शन गौतम">Sudarshan Gautam</h1>
+  <p data-en="Researcher in Linguistics & NLP" data-sa="भाषाविज्ञान और एनएलपी में शोधकर्ता">Researcher in Linguistics & NLP</p>
+  <a href="CV.pdf" class="btn" target="_blank" data-en="Download CV" data-sa="CV डाउनलोड करें">Download CV</a>
+</header>
+
+<!-- About -->
+<section id="about" class="about">
+  <h2 data-en="About Me" data-sa="मेरे बारे में">About Me</h2>
+  <p data-en="Introduction" data-sa="परिचय">Comprehensive training in Vyākaraṇa (Pāṇinian Grammar), Nyāya, Mīmāṁsā, Vedānta, and Vedic Śrauta Yajñas both in theory and practice.</p>
+  <p data-en="Interest" data-sa="रुचि">Paninian Grammar, Semantic Analysis, Indian Knowledge Traditions</p>
+</section>
+
+<!-- Awards & Achievements -->
+<section id="achievements" class="achievements">
+  <h2 data-en="Awards & Achievements" data-sa="पुरस्कार और उपलब्धियाँ">Awards & Achievements</h2>
+  <ul>
+    <li><strong>Gold Medals in Acharya (M.A) – Vyakarana (Sanskrit Grammar), 2021:</strong>
+      <ul>
+        <li>Sampurnanand Sanskrit University Gold Medal</li>
+        <li>Pt. Brahmadatta Dwivedi Gold Medal</li>
+        <li>Shri Vimal Kumar Poddar Gold Medal</li>
+        <li>Mahamandaleshwar Pavahari Swami Balakrishna Yati Ji Maharaj Gold Medal</li>
+        <li>Mahanta Rameshwar Puri Gold Medal</li>
+      </ul>
+    </li>
+    <li>UGC NET JRF Award (2022)</li>
+    <li>All India Shalaka Competition Gold Medals in Mīmāṁsā (2019 & 2022)</li>
+    <li>Top positions in multiple Shastrartha (philosophical debates) and Vakyartha (interpretative discussions)</li>
+  </ul>
+</section>
+
+<!-- Skills & Expertise -->
+<section id="skills" class="skills">
+  <h2 data-en="Skills & Expertise" data-sa="कौशल और विशेषज्ञता">Skills & Expertise</h2>
+  <ul>
+    <li>Paninian Grammar</li>
+    <li>Semantics</li>
+    <li>Syntax</li>
+    <li>Nyāya Darśana (Indian Logic)</li>
+    <li>Mīmāṁsā Darśana (Vedic Interpretation)</li>
+    <li>Śrauta Yajña (Vedic Rituals)</li>
+    <li>Indian Knowledge Tradition</li>
+  </ul>
+</section>
+
+<!-- Workshops & Training -->
+<section id="workshops" class="workshops">
+  <h2 data-en="Workshops & Training" data-sa="कार्यशालाएँ">Workshops & Training</h2>
+  <div class="tabs">
+    <button class="tablinks" onclick="openTab(event,'WorkshopInternational')">International</button>
+    <button class="tablinks" onclick="openTab(event,'WorkshopNational')">National</button>
+  </div>
+  <div id="WorkshopInternational" class="tabcontent">
+    <ul>
+      <li>International Workshop Example 1 – 2023</li>
+      <li>International Workshop Example 2 – 2024</li>
+    </ul>
+  </div>
+  <div id="WorkshopNational" class="tabcontent">
+    <ul>
+      <li>National Workshop on "Various Dimensions of Sanskrit and Computer Science" – Vedic Science Centre, BHU, Varanasi (2024)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Seminars/Conferences -->
+<section id="seminars" class="seminars">
+  <h2 data-en="Seminars/Conferences" data-sa="सम्मेलन/संगोष्ठियाँ">Seminars/Conferences</h2>
+  <div class="tabs">
+    <button class="tablinks" onclick="openTab(event,'SeminarInternational')">International</button>
+    <button class="tablinks" onclick="openTab(event,'SeminarNational')">National</button>
+  </div>
+  <div id="SeminarInternational" class="tabcontent">
+    <ul>
+      <li>"Śrauta-Yajñeṣu Pāṇinīyopakāraḥ" – Central Sanskrit University, Prayagraj (2023)</li>
+    </ul>
+  </div>
+  <div id="SeminarNational" class="tabcontent">
+    <ul>
+      <li>"Pāṇinīya-Samāsa-Siddhānta-Vimarśaḥ" – All India Patanjali Seminar, BHU, Varanasi (2023)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Lectures -->
+<section id="lectures" class="lectures">
+  <h2 data-en="Lectures" data-sa="व्याख्यान">Lectures</h2>
+  <ul>
+    <li>International Conference on "Āyurveda, Dhanurveda, Arthaśāstra, and Śāstravākyārtha in Gurukula Education" – Sampurnanand Sanskrit University, Varanasi (2019)</li>
+  </ul>
+</section>
+
+<!-- Publications -->
+<section id="publications" class="publications">
+  <h2 data-en="Publications" data-sa="प्रकाशन">Publications</h2>
+  <ul>
+    <li>Title of Paper 1 – Journal/Conference, 2023 <a href="https://example.com" target="_blank">Link</a></li>
+    <li>Title of Paper 2 – Journal/Conference, 2022 <a href="https://example.com" target="_blank">Link</a></li>
+  </ul>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery">
+  <h2 data-en="Gallery" data-sa="गैलरी">Gallery</h2>
+  <div class="gallery-grid">
+    <div>
+      <img src="gallery1.jpg" alt="Event 1">
+      <h3>Event 1</h3>
+      <p>Description of Event 1</p>
+    </div>
+    <div>
+      <img src="gallery2.jpg" alt="Event 2">
+      <h3>Event 2</h3>
+      <p>Description of Event 2</p>
+    </div>
+  </div>
+</section>
+
+<!-- Additional Info -->
+<section id="additional" class="additional">
+  <h2 data-en="Additional Info" data-sa="अतिरिक्त जानकारी">Additional Info</h2>
+  <p>Early education completed in traditional Gurukul system; specialised in Vyākaraṇa (Pāṇinian Grammar).</p>
+  <p>Training in Nyāya, Mīmāṁsā, Vedānta, and Vedic Śrauta Yajñas.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2 data-en="Contact" data-sa="संपर्क करें">Contact</h2>
+  <a href="mailto:your-email@example.com">Email Me</a>
+  <a href="https://orcid.org/" target="_blank">ORCID</a>
+  <a href="https://scholar.google.com/" target="_blank">Google Scholar</a>
+  <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2025 Sudarshan Gautam. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
